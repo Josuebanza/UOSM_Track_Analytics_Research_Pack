@@ -1,0 +1,19 @@
+@startuml
+[*] --> Unanchored
+Unanchored --> Before : certain BEFORE
+Unanchored --> After : certain AFTER
+Before --> Before : certain BEFORE / clear candidate, gap
+Before --> Pending : near gate / evaluate segment
+Before --> After : certain AFTER / emit iff valid candidate and no gap
+Pending --> Pending : near gate / keep latest valid forward intersection
+mark gap if dt too large
+Pending --> Before : certain BEFORE / discard
+Pending --> After : certain AFTER / emit iff candidate and no gap
+After --> After : AFTER or near gate
+After --> Before : certain BEFORE / re-arm
+note right of Pending
+ Crossing time interpolated on segment;
+ confirmation time = current sample.
+ t > 1e-9, finite gate, forward dot product.
+end note
+@enduml

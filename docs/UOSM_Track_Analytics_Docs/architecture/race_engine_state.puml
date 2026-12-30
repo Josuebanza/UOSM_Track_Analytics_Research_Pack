@@ -1,0 +1,20 @@
+@startuml
+[*] --> Waiting
+Waiting --> Waiting : non-start gate / ignore
+Waiting --> Active : start gate / lap starts
+Active --> Active : expected non-start gate / append
+Active --> Invalid : unexpected non-start gate / append
+Invalid --> Invalid : non-start gate / append
+Active --> Active : start gate / close candidate;
+valid iff exact sequence; start next lap
+Invalid --> Active : start gate / emit invalid lap; restart
+note right of Active
+ Provisional sectors from valid prefix.
+ A missing final gate leaves incomplete lap.
+ Duration/distance checks are in pipeline.
+end note
+note bottom
+ Unknown or non-increasing events raise ValueError;
+ reset returns to Waiting.
+end note
+@enduml

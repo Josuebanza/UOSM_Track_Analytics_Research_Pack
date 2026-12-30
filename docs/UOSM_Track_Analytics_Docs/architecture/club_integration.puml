@@ -1,0 +1,31 @@
+@startuml
+left to right direction
+rectangle "Vehicle / mechanical + electrical" as V
+rectangle "Embedded C / acquisition" as EMB
+queue "MQTT broker" as MQ
+database "Local CSV / historical storage" as CSV
+rectangle "Python batch engine
+validated on historical CSV" as P
+rectangle "V2 adapter / live orchestration
+PROPOSED" as A
+rectangle "FastAPI REST / WebSocket
+PROPOSED" as API
+rectangle "React / Component Lab
+PROPOSED integration" as UI
+rectangle "Grafana / data source
+PROPOSED integration" as GF
+V --> EMB : sensors
+EMB --> CSV : design 10 Hz
+EMB --> MQ : design 1 Hz
+CSV --> P : normalized historical CSV
+MQ ..> A : future subscriber
+A ..> P : canonical session / replay
+P ..> API : DTO
+API ..> UI
+API ..> GF : suitable data source TBD
+note bottom of MQ
+ Network design: Linux networking, NetBird overlay;
+ club services hosted on Proxmox VMs.
+ Deployment of this engine not yet verified.
+end note
+@enduml

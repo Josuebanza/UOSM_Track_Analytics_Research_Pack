@@ -1,0 +1,24 @@
+{
+  "source": "https://github.com/UOSupermileage/UOSM-TelemetryDataProcessing/blob/47c97bbb92a50add9391bfa0494841cb2a67aa9d/old/SEM_2023_04_15.csv",
+  "git_blob": "74a1b89a26d649d74f2f4520feb55a0573b1f6e6",
+  "rows": 20172,
+  "position_fields_numeric": 20172,
+  "duration_s": 2017.1,
+  "median_row_dt_s": 0.1,
+  "coordinate_changes": 1963,
+  "median_coordinate_change_dt_s": 1.0,
+  "p90_coordinate_change_dt_s": 1.01,
+  "lap_label_rows": {
+    "1": 4785,
+    "2": 5876,
+    "3": 9511
+  },
+  "label_change_elapsed_s": [
+    478.49,
+    1066.09
+  ],
+  "fix_quality_counts": {
+    "1.0": 20172
+  },
+  "caution": "Coordinate changes are a proxy, not measured GNSS fix rate. Labels are not independent timing; lap 3 is not closed in this recording. GPS UTC and dilution columns contain dates. Energy unit and meter scope need confirmation."
+}

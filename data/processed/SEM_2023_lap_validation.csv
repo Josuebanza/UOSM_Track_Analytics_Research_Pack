@@ -1,0 +1,3 @@
+lap_id,observed_sequence,sequence_valid,lap_valid
+1,"['G0', 'G1', 'G2', 'G0']",True,True
+2,"['G0', 'G1', 'G2', 'G0']",True,True

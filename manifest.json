@@ -1,0 +1,303 @@
+[
+  {
+    "repo": "UOSupermileage/UOSM-TelemetryDataProcessing",
+    "ref": "47c97bbb92a50add9391bfa0494841cb2a67aa9d",
+    "path": "old/SEM_2023_04_15.csv",
+    "sha": "74a1b89a26d649d74f2f4520feb55a0573b1f6e6",
+    "bytes": 3374339,
+    "priority": "P0",
+    "notes": "Trace GPS, énergie et tours"
+  },
+  {
+    "repo": "UOSupermileage/UOSM-TelemetryDataProcessing",
+    "ref": "47c97bbb92a50add9391bfa0494841cb2a67aa9d",
+    "path": "old/V_lo_dans_l_apr_s_midi.csv",
+    "sha": "527e2cc3a05d667170caee9b2b20a167d42d633b",
+    "bytes": 505666,
+    "priority": "P1",
+    "notes": "Trace FIT/Strava probablement vélo"
+  },
+  {
+    "repo": "UOSupermileage/UOSM-TelemetryDataProcessing",
+    "ref": "47c97bbb92a50add9391bfa0494841cb2a67aa9d",
+    "path": "old/StravaDatalogger.ipynb",
+    "sha": "76c85c8d01820abc645393f1707d60f2888dbe4a",
+    "bytes": 810,
+    "priority": "P1",
+    "notes": "Ancien notebook FIT",
+    "bundled": true
+  },
+  {
+    "repo": "UOSupermileage/UOSM-TelemetryDataProcessing",
+    "ref": "47c97bbb92a50add9391bfa0494841cb2a67aa9d",
+    "path": "old/SemTelemetry.py",
+    "sha": "6a45f0a5f3dacf49d1cdced7ed2b065c4547cb65",
+    "bytes": 5110,
+    "priority": "P1",
+    "notes": "Analyse historique; formules à auditer"
+  },
+  {
+    "repo": "UOSupermileage/UOSM-TelemetryDataProcessing",
+    "ref": "47c97bbb92a50add9391bfa0494841cb2a67aa9d",
+    "path": "Telemetry.py",
+    "sha": "274906ffc906690372c7a24bf241a4ca6afaf103",
+    "bytes": 3987,
+    "priority": "P1",
+    "notes": "Classe et calculs historiques; ne pas réutiliser sans tests"
+  },
+  {
+    "repo": "UOSupermileage/UOSM-TelemetryDataProcessing",
+    "ref": "47c97bbb92a50add9391bfa0494841cb2a67aa9d",
+    "path": "CodeConversions.ipynb",
+    "sha": "3bc02ea7103a15409d21f3221c1cc6b140e978fb",
+    "bytes": 317847,
+    "priority": "P1",
+    "notes": "Calibration, interpolation, SciPy; accès AWS non nécessaire"
+  },
+  {
+    "repo": "UOSupermileage/UOSM-TelemetryDataProcessing",
+    "ref": "47c97bbb92a50add9391bfa0494841cb2a67aa9d",
+    "path": "BatteryMath.ipynb",
+    "sha": "8803be51ec7f58cb56222f99244ca90250c523dd",
+    "bytes": 32339,
+    "priority": "P1",
+    "notes": "Mesures électriques et calibration"
+  },
+  {
+    "repo": "UOSupermileage/UOSM-TelemetryDataProcessing",
+    "ref": "47c97bbb92a50add9391bfa0494841cb2a67aa9d",
+    "path": "new/CustomTelemetry.ipynb",
+    "sha": "e093247dde792498206c9917127734a85f39e5f9",
+    "bytes": 444512,
+    "priority": "P1",
+    "notes": "Analyse des essais"
+  },
+  {
+    "repo": "UOSupermileage/UOSM-TelemetryDataProcessing",
+    "ref": "47c97bbb92a50add9391bfa0494841cb2a67aa9d",
+    "path": "new/Datalogger.ipynb",
+    "sha": "485f480c9e975c120dbb1e6a098ba63773ec5124",
+    "bytes": 659614,
+    "priority": "P1",
+    "notes": "Analyse datalogger"
+  },
+  {
+    "repo": "UOSupermileage/UOSM-TelemetryDataProcessing",
+    "ref": "47c97bbb92a50add9391bfa0494841cb2a67aa9d",
+    "path": "new/NulRemover.py",
+    "sha": "a2ddb208894444444c4aa43a701b0edb8c54d1b6",
+    "bytes": 255,
+    "priority": "P1",
+    "notes": "Outil de nettoyage; ne jamais modifier les originaux",
+    "bundled": true
+  },
+  {
+    "repo": "UOSupermileage/UOSM-TelemetryDataProcessing",
+    "ref": "47c97bbb92a50add9391bfa0494841cb2a67aa9d",
+    "path": "new/SEM_2026/d_74.csv",
+    "sha": "ffa56894d3dc5e75dbe19699dacf79f58b5ff019",
+    "bytes": 1248651,
+    "priority": "P1",
+    "notes": "Trace 2026, contenu à auditer"
+  },
+  {
+    "repo": "UOSupermileage/UOSM-TelemetryDataProcessing",
+    "ref": "47c97bbb92a50add9391bfa0494841cb2a67aa9d",
+    "path": "new/SEM_2026/d_89.csv",
+    "sha": "617ba695665183d638ed44d9b119f51a466dd6b5",
+    "bytes": 1045921,
+    "priority": "P1",
+    "notes": "Trace 2026 sans GPS dans en-tête inspecté"
+  },
+  {
+    "repo": "UOSupermileage/UOSM-TelemetryDataProcessing",
+    "ref": "47c97bbb92a50add9391bfa0494841cb2a67aa9d",
+    "path": "new/SEM_2026/d_91.csv",
+    "sha": "065442cce4001b777ffb08c75008b885eddccadc",
+    "bytes": 1051444,
+    "priority": "P1",
+    "notes": "Trace 2026, contenu à auditer"
+  },
+  {
+    "repo": "UOSupermileage/UOSM-TelemetryDataProcessing",
+    "ref": "47c97bbb92a50add9391bfa0494841cb2a67aa9d",
+    "path": "new/TestDay_April4_2026/CustomTelemetry_MillerRun1_acutal50_percent_throttle.ipynb",
+    "sha": "71b9258778c43495714be7efc9590dd58970a8bb",
+    "bytes": 790142,
+    "priority": "P2",
+    "notes": "Même blob que les trois autres notebooks nommés"
+  },
+  {
+    "repo": "UOSupermileage/UOSM-TelemetryDataProcessing",
+    "ref": "47c97bbb92a50add9391bfa0494841cb2a67aa9d",
+    "path": "new/TestDay_April4_2026/CustomTelemetry_MillerRun2_burn_and_coast.ipynb",
+    "sha": "71b9258778c43495714be7efc9590dd58970a8bb",
+    "bytes": 790142,
+    "priority": "P2",
+    "notes": "Doublon exact"
+  },
+  {
+    "repo": "UOSupermileage/UOSM-TelemetryDataProcessing",
+    "ref": "47c97bbb92a50add9391bfa0494841cb2a67aa9d",
+    "path": "new/TestDay_April4_2026/CustomTelemetry_SimonRun1_50_percetn.ipynb",
+    "sha": "71b9258778c43495714be7efc9590dd58970a8bb",
+    "bytes": 790142,
+    "priority": "P2",
+    "notes": "Doublon exact"
+  },
+  {
+    "repo": "UOSupermileage/UOSM-TelemetryDataProcessing",
+    "ref": "47c97bbb92a50add9391bfa0494841cb2a67aa9d",
+    "path": "new/TestDay_April4_2026/CustomTelemetry_SimonRun2_BurnAndCoast.ipynb",
+    "sha": "71b9258778c43495714be7efc9590dd58970a8bb",
+    "bytes": 790142,
+    "priority": "P1",
+    "notes": "Notebook de comparaison; association aux essais à confirmer"
+  },
+  {
+    "repo": "UOSupermileage/UOSM-TelemetryDataProcessing",
+    "ref": "47c97bbb92a50add9391bfa0494841cb2a67aa9d",
+    "path": "new/new current sense/d_44.csv",
+    "sha": "668371fedc2d39e6df9c2654052ac6abdcff21af",
+    "bytes": 343066,
+    "priority": "P1",
+    "notes": "Fichier référencé par notebook Burn & Coast"
+  },
+  {
+    "repo": "UOSupermileage/UOSM-TelemetryDataProcessing",
+    "ref": "47c97bbb92a50add9391bfa0494841cb2a67aa9d",
+    "path": "new/new current sense/d_45.csv",
+    "sha": "31988560a459708b8118b5519e6793ba92b2b03b",
+    "bytes": 929484,
+    "priority": "P1",
+    "notes": "Fichier référencé par notebook Burn & Coast"
+  },
+  {
+    "repo": "UOSupermileage/UOSM-TelemetryDataProcessing",
+    "ref": "47c97bbb92a50add9391bfa0494841cb2a67aa9d",
+    "path": "data/230604-174212.csv",
+    "sha": "17bff41e8871721a278ff3a6171f74a8da013bc7",
+    "bytes": 166237,
+    "priority": "P1",
+    "notes": "Datalogger 2023, courant/tension"
+  },
+  {
+    "repo": "UOSupermileage/UOSM-TelemetryDataProcessing",
+    "ref": "47c97bbb92a50add9391bfa0494841cb2a67aa9d",
+    "path": "data/currentComparison.csv",
+    "sha": "8a60cdd67914c13c5442a975eb2fdcae398180e0",
+    "bytes": 328139,
+    "priority": "P1",
+    "notes": "Calibration courant"
+  },
+  {
+    "repo": "UOSupermileage/Telemetry_Frontend",
+    "ref": "main",
+    "path": "src/data/sem_2023_us.csv",
+    "sha": "f9e442171c6e334fc158ebe66c644ad8fdc27ceb",
+    "bytes": null,
+    "priority": "P0",
+    "notes": "Tracé de référence 2023, correspondance à vérifier"
+  },
+  {
+    "repo": "UOSupermileage/Telemetry_Frontend",
+    "ref": "main",
+    "path": "README.md",
+    "sha": null,
+    "bytes": null,
+    "priority": "P1",
+    "notes": "Contrat et architecture web"
+  },
+  {
+    "repo": "UOSupermileage/Telemetry_Backend",
+    "ref": "52963b93a12d9569abb2ed2c07f272516595ea54",
+    "path": "docs/telemetry-units.md",
+    "sha": null,
+    "bytes": null,
+    "priority": "P1",
+    "notes": "Unités V1"
+  },
+  {
+    "repo": "UOSupermileage/Telemetry_Backend",
+    "ref": "52963b93a12d9569abb2ed2c07f272516595ea54",
+    "path": "app/db/schema.sql",
+    "sha": null,
+    "bytes": null,
+    "priority": "P1",
+    "notes": "Schéma existant"
+  },
+  {
+    "repo": "UOSupermileage/Telemetry_Board_2026",
+    "ref": "43f3c89c7957260d8e242138645fc3aa064db90b",
+    "path": "src/main.c",
+    "sha": null,
+    "bytes": null,
+    "priority": "P1",
+    "notes": "CSV commenté, boucle/MQTT"
+  },
+  {
+    "repo": "UOSupermileage/Telemetry_Board_2026",
+    "ref": "43f3c89c7957260d8e242138645fc3aa064db90b",
+    "path": "src/processing.c",
+    "sha": null,
+    "bytes": null,
+    "priority": "P1",
+    "notes": "GPS, Hall, énergie TODO"
+  },
+  {
+    "repo": "UOSupermileage/Telemetry_Board_2026",
+    "ref": "43f3c89c7957260d8e242138645fc3aa064db90b",
+    "path": "include/telemetry.h",
+    "sha": null,
+    "bytes": null,
+    "priority": "P1",
+    "notes": "Contrat embarqué"
+  },
+  {
+    "repo": "UOSupermileage/Telemetry_Board_2026",
+    "ref": "43f3c89c7957260d8e242138645fc3aa064db90b",
+    "path": "pi/usr/local/bin/ntrip_rtk.py",
+    "sha": null,
+    "bytes": null,
+    "priority": "P1",
+    "notes": "RTK/NTRIP"
+  },
+  {
+    "repo": "UOSupermileage/UOSM-Telemetry",
+    "ref": "55bacd5a74758ec00f473228141f3f720ed725ef",
+    "path": "README.md",
+    "sha": "3661cfa81d77e546390d18d7f73ceff2baba05f4",
+    "bytes": 770,
+    "priority": "P1",
+    "notes": "Idée de calcul efficacité par tour en 2023",
+    "bundled": true
+  },
+  {
+    "repo": "UOSupermileage/UOSM-Telemetry",
+    "ref": "55bacd5a74758ec00f473228141f3f720ed725ef",
+    "path": "lib/UOSM-Sensor/Inc/GPSSensor.hpp",
+    "sha": null,
+    "bytes": null,
+    "priority": "P1",
+    "notes": "Capteur historique"
+  },
+  {
+    "repo": "UOSupermileage/UOSM-Telemetry",
+    "ref": "55bacd5a74758ec00f473228141f3f720ed725ef",
+    "path": "include/Config.h",
+    "sha": null,
+    "bytes": null,
+    "priority": "P1",
+    "notes": "GPS désactivé dans la configuration inspectée"
+  },
+  {
+    "repo": "UOSupermileage/UOSM-TelemetryDataProcessing",
+    "ref": "47c97bbb92a50add9391bfa0494841cb2a67aa9d",
+    "path": "new/SEM_2026/d_90.csv",
+    "sha": "c4121e8a00456e70dea917f43b10e59ca74bae22",
+    "bytes": 5579,
+    "priority": "P1",
+    "notes": "Trace stationnaire complète 2026; sans GPS",
+    "bundled": true
+  }
+]

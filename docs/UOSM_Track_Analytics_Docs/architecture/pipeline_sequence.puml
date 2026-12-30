@@ -1,0 +1,41 @@
+@startuml
+actor Analyst
+participant Adapter
+participant Track
+participant Pipeline
+participant Geometry
+participant Gates
+participant Race
+participant "Energy / Driving / Physics" as Metrics
+participant Spatial
+Analyst -> Adapter : load_normalized_csv(path)
+Adapter --> Analyst : TelemetrySession
+Analyst -> Track : load(json)
+Track --> Analyst : validated Track
+Analyst -> Pipeline : analyze_session(session,track,config)
+Pipeline -> Geometry : project and retain position changes
+loop each gate
+ Pipeline -> Gates : detect_forward_crossings
+ Gates --> Pipeline : crossing events
+end
+Pipeline -> Pipeline : sort by crossing_time_s
+loop each event
+ Pipeline -> Race : update(gate_id,time)
+ Race --> Pipeline : LapTiming or None
+end
+Pipeline -> Pipeline : duration/distance plausibility
+alt no valid lap
+ Pipeline --> Analyst : partial results + warning
+else valid laps
+ opt speed and power available / gap policy OK
+  Pipeline -> Metrics : analyze valid laps and sectors
+ end
+ opt include_spatial
+  Pipeline -> Spatial : build reference, match, assess quality
+  opt acceptable matching + power + gap policy OK
+   Pipeline -> Spatial : analyze_spatial_bins
+  end
+ end
+ Pipeline --> Analyst : SessionAnalytics
+end
+@enduml

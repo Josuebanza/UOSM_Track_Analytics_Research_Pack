@@ -1,0 +1,113 @@
+@startuml
+hide empty members
+class Track <<frozen>> {
+ track_id: str
+ projection: str
+ earth_radius_m: float
+ reference_length_m: float
+ gate_sequence: tuple
+ +load(path): Track
+ +get_gate(id): Gate
+ +sectors: tuple
+}
+class Origin <<frozen>> {
+ latitude_deg: float
+ longitude_deg: float
+}
+class Gate <<frozen>> {
+ gate_id: str
+ center: Point2D
+ c: Point2D
+ d: Point2D
+ direction: Point2D
+ width_m: float
+}
+class DetectionParameters <<frozen>> {
+ band_m: float
+ max_interval_s: float
+}
+class Sector <<frozen>> {
+ sector_id: int
+ start_gate: str
+ end_gate: str
+}
+Track *-- Origin
+Track *-- "2..*" Gate
+Track *-- DetectionParameters
+Track ..> Sector : derives
+class GateDetector {
+ -previous_point
+ -previous_time
+ -anchor_side
+ -candidate
+ -gap
+ +update(point,time_s): CrossingEvent or None
+ +reset()
+}
+class CrossingEvent <<frozen>> {
+ point_index: int
+ fraction: float
+ crossing_time_s: float
+ confirmed_at_s: float
+ x_m: float
+ y_m: float
+ gps_interval_s: float
+}
+GateDetector ..> CrossingEvent : creates
+GateDetector ..> Gate : configured from fields
+class RaceEngine {
+ -sequence
+ -observed
+ +update(gate_id,crossing_time_s): LapTiming or None
+ +active_lap_id
+ +active_sector_id
+ +expected_gate
+ +provisional_sectors
+ +reset()
+}
+class LapTiming <<frozen>> {
+ lap_id: int
+ start_s: float
+ end_s: float
+ observed_sequence: tuple
+ sequence_valid: bool
+ +duration_s: float
+}
+class SectorTiming <<frozen>> {
+ lap_id: int
+ sector_id: int
+ start_gate: str
+ end_gate: str
+ start_s: float
+ end_s: float
+ +duration_s: float
+}
+RaceEngine ..> LapTiming : creates
+LapTiming *-- "0..*" SectorTiming
+class TelemetrySession <<frozen>> {
+ elapsed_s: ndarray
+ latitude_deg: ndarray
+ longitude_deg: ndarray
+ speed_ms: ndarray or None
+ power_W: ndarray or None
+}
+class AnalysisConfig <<frozen>>
+class SessionAnalytics {
+ track_id: str
+ gate_events: list
+ laps: list
+ sectors: list
+ diagnostics: dict
+ reference_paths: dict
+ matched_paths: dict
+}
+class Pipeline <<module>> {
+ +analyze_session(session,circuit,config): SessionAnalytics
+}
+Pipeline ..> TelemetrySession
+Pipeline ..> Track
+Pipeline ..> AnalysisConfig
+Pipeline ..> SessionAnalytics
+Pipeline ..> RaceEngine
+Pipeline ..> GateDetector
+@enduml

@@ -1,0 +1,40 @@
+@startuml
+skinparam componentStyle rectangle
+left to right direction
+artifact "CSV normalisé" as CSV
+artifact "JSON circuit" as JSON
+component "Notebook / application Python" as Client
+package "track_analytics" {
+ component adapters as A
+ component telemetry as T
+ component track as C
+ component pipeline as P
+ component geometry as G
+ component numerics as N
+ component gates as GD
+ component race as R
+ component energy as E
+ component spatial as S
+ component driving as D
+ component physics as V
+}
+CSV --> A : lecture
+A --> T : construit
+JSON --> C : load
+Client --> P : analyze_session
+P --> T
+P --> C
+P --> G
+P --> GD
+P --> R
+P --> E
+P --> S
+P --> D
+P --> V
+C --> G
+GD --> G
+E --> N
+S --> N
+D --> N
+V --> N
+@enduml
